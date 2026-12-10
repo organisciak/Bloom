@@ -32,6 +32,11 @@ export function WelcomeTab({ context }) {
         </a>
         , or generate a composition and hit play.
       </p>
+      <p>
+        Curious how dance music fits together? Step through{' '}
+        <a href={`${baseNoTrailing}/?deck=genres`}>eleven electronic genres, one change at a time</a>
+        , from house to drum &amp; bass.
+      </p>
       <div className="mt-2 flex flex-col gap-2">
         <SpecialActionButton label="Generate composition" onClick={handleOpenCompose} />
         <p className="text-sm text-foreground opacity-80">

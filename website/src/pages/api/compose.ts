@@ -5,7 +5,7 @@ import { extractOpenAIText, withOpenAIMaxTokens, withOpenAITemperature } from '.
 
 export const prerender = false;
 
-const DEFAULT_CLAUDE_MODEL = 'claude-sonnet-4-5-20250929';
+const DEFAULT_CLAUDE_MODEL = 'claude-sonnet-5-5';
 const DEFAULT_OPENAI_MODEL = 'gpt-5-mini';
 const DEFAULT_MAX_TOKENS = 2048;
 
